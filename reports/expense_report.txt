@@ -1,0 +1,27 @@
+
+PERSONAL EXPENSE TRACKER REPORT
+--------------------------------
+
+Total Spending: ₹14320
+
+Highest Spending Category: Travel
+
+Average Daily Spending: ₹1432.00
+
+Category-wise Summary:
+Category
+Bills            4000
+Entertainment     700
+Food             1000
+Shopping         3500
+Transport         120
+Travel           5000
+Name: Amount, dtype: int64
+
+Payment Method Summary:
+Payment_Method
+Cash            870
+Credit Card    6500
+Debit Card     2700
+UPI            4250
+Name: Amount, dtype: int64
